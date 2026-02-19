@@ -1,0 +1,50 @@
+body{
+    margin: 0;
+    font-family: Arial,sans-serif;
+    background: lightskyblue;
+}
+.header{
+    background: lightpink;
+    padding: 20px;
+    text-align: center;
+}
+nav a{
+   margin: 0 10px;
+   color: darkblue;
+   text-decoration: underline;
+   font-weight: bold; 
+}
+.section{
+    margin-top: 40px;
+}
+h2{
+    border-bottom: 2px solid black;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+.skill-bar{
+    width: 100%;
+    background-color: #ddd;
+    height: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.skill{
+    height: 15px;
+    background-color: #2c3e50;
+    border-radius: 10px;
+}
+.html{
+    width: 90%;
+}
+.java{
+    width: 60%;
+}
+.css{
+    width: 85%;
+}
+footer{
+    color: black;
+    text-align: center;
+    padding: 10px;
+}
